@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>MATLAB 関連ブログ RSS</title>
+        <link>https://minoue-xx.github.io/MATLAB-blog-rss-feed/</link>
+        <description>MATLAB に関するブログの更新をまとめたRSSフィード</description>
+        <lastBuildDate>Sat, 05 Dec 2026 17:41:26 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>minoue-xx/MATLAB-blog-rss-feed</generator>
+        <language>ja</language>
+        <image>
+            <title>MATLAB 関連ブログ RSS</title>
+            <url>https://minoue-xx.github.io/MATLAB-blog-rss-feed/images/icon.png</url>
+            <link>https://minoue-xx.github.io/MATLAB-blog-rss-feed/</link>
+        </image>
+        <copyright>minoue-xx/MATLAB-blog-rss-feed</copyright>
+        <atom:link href="https://minoue-xx.github.io/MATLAB-blog-rss-feed/feeds/rss.xml" rel="self" type="application/rss+xml"/>
+        <item>
+            <title><![CDATA[simulinkモデル作成着手から累計作業時間40時間で実機検証できた話 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+            <link>https://qiita.com/griffin921/items/fc48b9881bdb4ed25b12</link>
+            <guid>https://qiita.com/griffin921/items/fc48b9881bdb4ed25b12</guid>
+            <pubDate>Fri, 04 Dec 2026 22:05:15 GMT</pubDate>
+            <description><![CDATA[いきなり：Simulink Agentic Toolkitオモシロイ 皆さんご存知だと思うが、LLM(Claude CodeとかCodexとかGitHub Copilotとか）を繋いでくれるMCP ServerやSimulink用Skillファイルなどがパッケージングされ...]]></description>
+            <content:encoded><![CDATA[いきなり：Simulink Agentic Toolkitオモシロイ 皆さんご存知だと思うが、LLM(Claude CodeとかCodexとかGitHub Copilotとか）を繋いでくれるMCP ServerやSimulink用Skillファイルなどがパッケージングされ...]]></content:encoded>
+            <enclosure length="0" url="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYzMzE2MzclMkZlYTZkNzM1MmQ2MTBlMGFlYjVjODE3ZjNhYjA4NzA5NTkyYTg3ZDBkJTJGeF9sYXJnZS5wbmclM0YxNTczMTM5MDM5P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz03OTdmMzZjOTU4YTczNjVjNzY3OTIzOTI1OTMxYzZkMw%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3De3521aa6210e345a063cbd0dd516ac33?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9c2ltdWxpbmslRTMlODMlQTIlRTMlODMlODclRTMlODMlQUIlRTQlQkQlOUMlRTYlODglOTAlRTclOUQlODAlRTYlODklOEIlRTMlODElOEIlRTMlODIlODklRTclQjQlQUYlRTglQTglODglRTQlQkQlOUMlRTYlQTUlQUQlRTYlOTklODIlRTklOTYlOTM0MCVFNiU5OSU4MiVFOSU5NiU5MyVFMyU4MSVBNyVFNSVBRSU5RiVFNiVBOSU5RiVFNiVBNCU5QyVFOCVBOCVCQyVFMyU4MSVBNyVFMyU4MSU4RCVFMyU4MSU5RiVFOCVBOSVCMSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTNlYTVkZDI5YWU5MDVhOGZmYzk4YjNjNDNhNjc1YjNj&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBncmlmZmluOTIxJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9YzM2YzRmMGU5ZjdlMzMzZTQyOGZkMTVjYzYwZDFmMzA&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=9c801ec98de47366d9d8b29dca5f0732"/>
+        </item>
+        <item>
+            <title><![CDATA[「読むのはローカル、書くのはクラウド」ブロック線図→Simulinkを VRAM 8GB で試したら、符号1つで答えが1から1/3に変わった | Zennの「MATLAB」のフィード]]></title>
+            <link>https://zenn.dev/hutian000/articles/4f2add5d6c271a</link>
+            <guid>https://zenn.dev/hutian000/articles/4f2add5d6c271a</guid>
+            <pubDate>Fri, 04 Dec 2026 09:57:31 GMT</pubDate>
+            <description><![CDATA[こんにちは、ふくろう先輩です🦉 理工系の院生で、研究まわりの作業を Claude で少しずつ自動化しています。 この記事では、制御のブロック線図の画像から構造を読み取り、Simulink のモデルを作って動かすまでを、手元の PC で動くローカルLLM と、クラウドの Claude で分担して試した結果をまとめます。 先に結論を3つ書きます。 きれいな画像なら、「画像を読むのはローカルの 8B、...]]></description>
+            <content:encoded><![CDATA[こんにちは、ふくろう先輩です🦉 理工系の院生で、研究まわりの作業を Claude で少しずつ自動化しています。 この記事では、制御のブロック線図の画像から構造を読み取り、Simulink のモデルを作って動かすまでを、手元の PC で動くローカルLLM と、クラウドの Claude で分担して試した結果をまとめます。 先に結論を3つ書きます。 きれいな画像なら、「画像を読むのはローカルの 8B、Simulink のコードを書くのは Claude」で全部合格しました（20/20）。 ローカルだけでは、Simulink のコードは一度も動きませんでした（0/36）。正しい構造を渡しても同じで...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--rtHwOhG2--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%258C%25E8%25AA%25AD%25E3%2582%2580%25E3%2581%25AE%25E3%2581%25AF%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25AB%25E3%2580%2581%25E6%259B%25B8%25E3%2581%258F%25E3%2581%25AE%25E3%2581%25AF%25E3%2582%25AF%25E3%2583%25A9%25E3%2582%25A6%25E3%2583%2589%25E3%2580%258D%25E3%2583%2596%25E3%2583%25AD%25E3%2583%2583%25E3%2582%25AF%25E7%25B7%259A%25E5%259B%25B3%25E2%2586%2592Simulink%25E3%2582%2592%2520VRAM%25208GB%2520%25E3%2581%25A7%25E8%25A9%25A6%25E3%2581%2597%25E3%2581%259F%25E3%2582%2589%25E3%2580%2581%25E7%25AC%25A6%25E5%258F%25B71%25E3%2581%25A4%25E3%2581%25A7%25E7%25AD%2594...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%25B5%25E3%2581%258F%25E3%2582%258D%25E3%2581%2586%25E5%2585%2588%25E8%25BC%25A9%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzY2MGI3NmZjMWQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[MATLABのコンテストをHackした話 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+            <link>https://qiita.com/tomtkg/items/a2a2f45abf7869c44740</link>
+            <guid>https://qiita.com/tomtkg/items/a2a2f45abf7869c44740</guid>
+            <pubDate>Thu, 03 Dec 2026 22:09:47 GMT</pubDate>
+            <description><![CDATA[MATLABのコンテストをHackした話を紹介します． コンテストの詳細，一般的な取り組み例については，昨日の記事をご確認ください．  本記事では，私が発見した運営の意図しない抜け道・裏技とそれを利用（Hack）して作成したゲームを紹介します． 2024年のMATLAB...]]></description>
+            <content:encoded><![CDATA[MATLABのコンテストをHackした話を紹介します． コンテストの詳細，一般的な取り組み例については，昨日の記事をご確認ください．  本記事では，私が発見した運営の意図しない抜け道・裏技とそれを利用（Hack）して作成したゲームを紹介します． 2024年のMATLAB...]]></content:encoded>
+            <enclosure length="0" url="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzA4MjU5JTJGcHJvZmlsZS1pbWFnZXMlMkYxNjg3NTY5NzA1P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iMzNhNzA1MjRkOTRmNDFhZjI2NWZmNmNlNDU2MTc0Yg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D668d18795128ef561cd1833baed884f2?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TUFUTEFCJUUzJTgxJUFFJUUzJTgyJUIzJUUzJTgzJUIzJUUzJTgzJTg2JUUzJTgyJUI5JUUzJTgzJTg4JUUzJTgyJTkySGFjayVFMyU4MSU5NyVFMyU4MSU5RiVFOCVBOSVCMSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTQzM2E3NzNlM2VkYjMwZDQ5N2NmOWFhOWFmNGJkMWQ5&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0b210a2cmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz00NTJlMjEzZjJhODA5OTc0Zjc1MWJkODI5NzYzZjdlOA&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=8e6e10531d1abfc1ca582b917dd26af2"/>
+        </item>
+        <item>
+            <title><![CDATA[MATLABでゲーム作成 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+            <link>https://qiita.com/tomtkg/items/dde31dc47d72dd1fa356</link>
+            <guid>https://qiita.com/tomtkg/items/dde31dc47d72dd1fa356</guid>
+            <pubDate>Wed, 02 Dec 2026 22:10:27 GMT</pubDate>
+            <description><![CDATA[今年もMATLABのコンテストに参加しています． 2026年は One-Button Game Mini Hack ということで， ボタン1個＆クリックしかできないという条件でのゲーム作成になります． ボタンの長押し（+ボタンを離したこと）も検知できません． コンテストはA...]]></description>
+            <content:encoded><![CDATA[今年もMATLABのコンテストに参加しています． 2026年は One-Button Game Mini Hack ということで， ボタン1個＆クリックしかできないという条件でのゲーム作成になります． ボタンの長押し（+ボタンを離したこと）も検知できません． コンテストはA...]]></content:encoded>
+            <enclosure length="0" url="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMzA4MjU5JTJGcHJvZmlsZS1pbWFnZXMlMkYxNjg3NTY5NzA1P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1iMzNhNzA1MjRkOTRmNDFhZjI2NWZmNmNlNDU2MTc0Yg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D668d18795128ef561cd1833baed884f2?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TUFUTEFCJUUzJTgxJUE3JUUzJTgyJUIyJUUzJTgzJUJDJUUzJTgzJUEwJUU0JUJEJTlDJUU2JTg4JTkwJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MGIzOThmODA5MzFjM2U5MmIyNWNhNDU2OThkZWI5YzM&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB0b210a2cmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz00NTJlMjEzZjJhODA5OTc0Zjc1MWJkODI5NzYzZjdlOA&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=0b3953ddfe9dd6fd4d8066996ad3dd57"/>
+        </item>
+        <item>
+            <title><![CDATA[SPRESENSE と ELTRES で、CO2 濃度と位置を 1 台から交互に送る実装 | Zennの「MATLAB」のフィード]]></title>
+            <link>https://zenn.dev/kd_yuta/articles/spresense-eltres-co2-mapping</link>
+            <guid>https://zenn.dev/kd_yuta/articles/spresense-eltres-co2-mapping</guid>
+            <pubDate>Thu, 26 Nov 2026 02:49:44 GMT</pubDate>
+            <description><![CDATA[近藤悠太です。2024 年の SPRESENSE 活用コンテストに出した作品「SPRESENSEとELTRES通信でCO2濃度をマッピング」で、クレスコ ELTRESアドオンボード優秀賞をいただきました。作品の解説は Elchika に書き、Elchika の閉鎖（2026 年 12 月 28 日）に合わせて ProtoPedia に移しました。 その後、2026 年にこの作品をリポジトリとして作...]]></description>
+            <content:encoded><![CDATA[近藤悠太です。2024 年の SPRESENSE 活用コンテストに出した作品「SPRESENSEとELTRES通信でCO2濃度をマッピング」で、クレスコ ELTRESアドオンボード優秀賞をいただきました。作品の解説は Elchika に書き、Elchika の閉鎖（2026 年 12 月 28 日）に合わせて ProtoPedia に移しました。 その後、2026 年にこの作品をリポジトリとして作り直しました。この記事では、作り直した版の実装のうち、1 台の SPRESENSE で CO2 濃度と位置情報を交互に送る部分を説明します。コンテストに出した時点の実装とは、細部が違います。 S...]]></content:encoded>
+            <enclosure length="0" type="png" url="https://res.cloudinary.com/zenn/image/upload/s--5i__c3ki--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:SPRESENSE%2520%25E3%2581%25A8%2520ELTRES%2520%25E3%2581%25A7%25E3%2580%2581CO2%2520%25E6%25BF%2583%25E5%25BA%25A6%25E3%2581%25A8%25E4%25BD%258D%25E7%25BD%25AE%25E3%2582%2592%25201%2520%25E5%258F%25B0%25E3%2581%258B%25E3%2582%2589%25E4%25BA%25A4%25E4%25BA%2592%25E3%2581%25AB%25E9%2580%2581%25E3%2582%258B%25E5%25AE%259F%25E8%25A3%2585%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E8%25BF%2591%25E8%2597%25A4%25E6%2582%25A0%25E5%25A4%25AA%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2UyNDY5Nzc3YzYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"/>
+        </item>
+        <item>
+            <title><![CDATA[圧縮性流体の基礎②：エネルギー保存則 | 流体シミュレーション | n's note]]></title>
+            <link>https://taku-naka.site/2026/11/23/computational-thermo-fluid-dynamics/compressible_flow2/</link>
+            <guid>https://taku-naka.site/?p=25078</guid>
+            <pubDate>Sun, 22 Nov 2026 20:38:50 GMT</pubDate>
+            <description><![CDATA[目次 はじめにこの記事のポイント全体像：内部エネルギーから定常流のエネルギー式へ温度と内部エネルギーを結び付ける第一法則で熱と仕事の符号を決める圧力が空気を押し込む仕事を数える内部エネルギーと流動仕事をまとめる定常流のエ […]]]></description>
+            <content:encoded><![CDATA[目次 はじめにこの記事のポイント全体像：内部エネルギーから定常流のエネルギー式へ温度と内部エネルギーを結び付ける第一法則で熱と仕事の符号を決める圧力が空気を押し込む仕事を数える内部エネルギーと流動仕事をまとめる定常流のエ […]]]></content:encoded>
+            <category>流体シミュレーション</category>
+            <enclosure length="0" type="png" url="http://taku-naka.site/wp-content/uploads/2022/01/whiite.png"/>
+        </item>
+        <item>
+            <title><![CDATA[圧縮性流体の基礎①：状態方程式と質量流量 | 流体シミュレーション | n's note]]></title>
+            <link>https://taku-naka.site/2026/11/22/computational-thermo-fluid-dynamics/compressible_flow1/</link>
+            <guid>https://taku-naka.site/?p=25048</guid>
+            <pubDate>Sun, 22 Nov 2026 11:36:38 GMT</pubDate>
+            <description><![CDATA[目次 はじめにこの記事のポイント全体像：密度から流速を求める式の関係圧縮性で増える未知数を整理する検査体積の収支から質量保存を求める密度が下がる管内で流速を求める比較する流量を同じ基準へそろえるまとめと次回へのつながり参 […]]]></description>
+            <content:encoded><![CDATA[目次 はじめにこの記事のポイント全体像：密度から流速を求める式の関係圧縮性で増える未知数を整理する検査体積の収支から質量保存を求める密度が下がる管内で流速を求める比較する流量を同じ基準へそろえるまとめと次回へのつながり参 […]]]></content:encoded>
+            <category>流体シミュレーション</category>
+            <enclosure length="0" type="png" url="http://taku-naka.site/wp-content/uploads/2022/01/whiite.png"/>
+        </item>
+    </channel>
+</rss>

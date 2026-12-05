@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://minoue-xx.github.io/MATLAB-blog-rss-feed/</id>
+    <title>MATLAB 関連ブログ RSS</title>
+    <updated>2026-12-05T17:41:26.566Z</updated>
+    <generator>minoue-xx/MATLAB-blog-rss-feed</generator>
+    <link rel="alternate" href="https://minoue-xx.github.io/MATLAB-blog-rss-feed/"/>
+    <link rel="self" href="https://minoue-xx.github.io/MATLAB-blog-rss-feed/feeds/atom.xml"/>
+    <subtitle>MATLAB に関するブログの更新をまとめたRSSフィード</subtitle>
+    <logo>https://minoue-xx.github.io/MATLAB-blog-rss-feed/images/icon.png</logo>
+    <icon>https://minoue-xx.github.io/MATLAB-blog-rss-feed/images/favicon.ico</icon>
+    <rights>minoue-xx/MATLAB-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[simulinkモデル作成着手から累計作業時間40時間で実機検証できた話 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/griffin921/items/fc48b9881bdb4ed25b12</id>
+        <link href="https://qiita.com/griffin921/items/fc48b9881bdb4ed25b12"/>
+        <updated>2026-12-04T22:05:15.000Z</updated>
+        <summary type="html"><![CDATA[いきなり：Simulink Agentic Toolkitオモシロイ 皆さんご存知だと思うが、LLM(Claude CodeとかCodexとかGitHub Copilotとか）を繋いでくれるMCP ServerやSimulink用Skillファイルなどがパッケージングされ...]]></summary>
+        <content type="html"><![CDATA[いきなり：Simulink Agentic Toolkitオモシロイ 皆さんご存知だと思うが、LLM(Claude CodeとかCodexとかGitHub Copilotとか）を繋いでくれるMCP ServerやSimulink用Skillファイルなどがパッケージングされ...]]></content>
+        <published>2026-12-04T22:05:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「読むのはローカル、書くのはクラウド」ブロック線図→Simulinkを VRAM 8GB で試したら、符号1つで答えが1から1/3に変わった | Zennの「MATLAB」のフィード]]></title>
+        <id>https://zenn.dev/hutian000/articles/4f2add5d6c271a</id>
+        <link href="https://zenn.dev/hutian000/articles/4f2add5d6c271a"/>
+        <updated>2026-12-04T09:57:31.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、ふくろう先輩です🦉 理工系の院生で、研究まわりの作業を Claude で少しずつ自動化しています。 この記事では、制御のブロック線図の画像から構造を読み取り、Simulink のモデルを作って動かすまでを、手元の PC で動くローカルLLM と、クラウドの Claude で分担して試した結果をまとめます。 先に結論を3つ書きます。 きれいな画像なら、「画像を読むのはローカルの 8B、...]]></summary>
+        <content type="html"><![CDATA[こんにちは、ふくろう先輩です🦉 理工系の院生で、研究まわりの作業を Claude で少しずつ自動化しています。 この記事では、制御のブロック線図の画像から構造を読み取り、Simulink のモデルを作って動かすまでを、手元の PC で動くローカルLLM と、クラウドの Claude で分担して試した結果をまとめます。 先に結論を3つ書きます。 きれいな画像なら、「画像を読むのはローカルの 8B、Simulink のコードを書くのは Claude」で全部合格しました（20/20）。 ローカルだけでは、Simulink のコードは一度も動きませんでした（0/36）。正しい構造を渡しても同じで...]]></content>
+        <author>
+            <name>ふくろう先輩</name>
+        </author>
+        <published>2026-12-04T09:57:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MATLABのコンテストをHackした話 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/tomtkg/items/a2a2f45abf7869c44740</id>
+        <link href="https://qiita.com/tomtkg/items/a2a2f45abf7869c44740"/>
+        <updated>2026-12-03T22:09:47.000Z</updated>
+        <summary type="html"><![CDATA[MATLABのコンテストをHackした話を紹介します． コンテストの詳細，一般的な取り組み例については，昨日の記事をご確認ください．  本記事では，私が発見した運営の意図しない抜け道・裏技とそれを利用（Hack）して作成したゲームを紹介します． 2024年のMATLAB...]]></summary>
+        <content type="html"><![CDATA[MATLABのコンテストをHackした話を紹介します． コンテストの詳細，一般的な取り組み例については，昨日の記事をご確認ください．  本記事では，私が発見した運営の意図しない抜け道・裏技とそれを利用（Hack）して作成したゲームを紹介します． 2024年のMATLAB...]]></content>
+        <published>2026-12-03T22:09:47.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MATLABでゲーム作成 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/tomtkg/items/dde31dc47d72dd1fa356</id>
+        <link href="https://qiita.com/tomtkg/items/dde31dc47d72dd1fa356"/>
+        <updated>2026-12-02T22:10:27.000Z</updated>
+        <summary type="html"><![CDATA[今年もMATLABのコンテストに参加しています． 2026年は One-Button Game Mini Hack ということで， ボタン1個＆クリックしかできないという条件でのゲーム作成になります． ボタンの長押し（+ボタンを離したこと）も検知できません． コンテストはA...]]></summary>
+        <content type="html"><![CDATA[今年もMATLABのコンテストに参加しています． 2026年は One-Button Game Mini Hack ということで， ボタン1個＆クリックしかできないという条件でのゲーム作成になります． ボタンの長押し（+ボタンを離したこと）も検知できません． コンテストはA...]]></content>
+        <published>2026-12-02T22:10:27.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SPRESENSE と ELTRES で、CO2 濃度と位置を 1 台から交互に送る実装 | Zennの「MATLAB」のフィード]]></title>
+        <id>https://zenn.dev/kd_yuta/articles/spresense-eltres-co2-mapping</id>
+        <link href="https://zenn.dev/kd_yuta/articles/spresense-eltres-co2-mapping"/>
+        <updated>2026-11-26T02:49:44.000Z</updated>
+        <summary type="html"><![CDATA[近藤悠太です。2024 年の SPRESENSE 活用コンテストに出した作品「SPRESENSEとELTRES通信でCO2濃度をマッピング」で、クレスコ ELTRESアドオンボード優秀賞をいただきました。作品の解説は Elchika に書き、Elchika の閉鎖（2026 年 12 月 28 日）に合わせて ProtoPedia に移しました。 その後、2026 年にこの作品をリポジトリとして作...]]></summary>
+        <content type="html"><![CDATA[近藤悠太です。2024 年の SPRESENSE 活用コンテストに出した作品「SPRESENSEとELTRES通信でCO2濃度をマッピング」で、クレスコ ELTRESアドオンボード優秀賞をいただきました。作品の解説は Elchika に書き、Elchika の閉鎖（2026 年 12 月 28 日）に合わせて ProtoPedia に移しました。 その後、2026 年にこの作品をリポジトリとして作り直しました。この記事では、作り直した版の実装のうち、1 台の SPRESENSE で CO2 濃度と位置情報を交互に送る部分を説明します。コンテストに出した時点の実装とは、細部が違います。 S...]]></content>
+        <author>
+            <name>近藤悠太</name>
+        </author>
+        <published>2026-11-26T02:49:44.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[圧縮性流体の基礎②：エネルギー保存則 | 流体シミュレーション | n's note]]></title>
+        <id>https://taku-naka.site/?p=25078</id>
+        <link href="https://taku-naka.site/2026/11/23/computational-thermo-fluid-dynamics/compressible_flow2/"/>
+        <updated>2026-11-22T20:38:50.000Z</updated>
+        <summary type="html"><![CDATA[目次 はじめにこの記事のポイント全体像：内部エネルギーから定常流のエネルギー式へ温度と内部エネルギーを結び付ける第一法則で熱と仕事の符号を決める圧力が空気を押し込む仕事を数える内部エネルギーと流動仕事をまとめる定常流のエ […]]]></summary>
+        <content type="html"><![CDATA[目次 はじめにこの記事のポイント全体像：内部エネルギーから定常流のエネルギー式へ温度と内部エネルギーを結び付ける第一法則で熱と仕事の符号を決める圧力が空気を押し込む仕事を数える内部エネルギーと流動仕事をまとめる定常流のエ […]]]></content>
+        <author>
+            <name>naka</name>
+        </author>
+        <category label="流体シミュレーション"/>
+        <published>2026-11-22T20:38:50.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[圧縮性流体の基礎①：状態方程式と質量流量 | 流体シミュレーション | n's note]]></title>
+        <id>https://taku-naka.site/?p=25048</id>
+        <link href="https://taku-naka.site/2026/11/22/computational-thermo-fluid-dynamics/compressible_flow1/"/>
+        <updated>2026-11-22T11:36:38.000Z</updated>
+        <summary type="html"><![CDATA[目次 はじめにこの記事のポイント全体像：密度から流速を求める式の関係圧縮性で増える未知数を整理する検査体積の収支から質量保存を求める密度が下がる管内で流速を求める比較する流量を同じ基準へそろえるまとめと次回へのつながり参 […]]]></summary>
+        <content type="html"><![CDATA[目次 はじめにこの記事のポイント全体像：密度から流速を求める式の関係圧縮性で増える未知数を整理する検査体積の収支から質量保存を求める密度が下がる管内で流速を求める比較する流量を同じ基準へそろえるまとめと次回へのつながり参 […]]]></content>
+        <author>
+            <name>naka</name>
+        </author>
+        <category label="流体シミュレーション"/>
+        <published>2026-11-22T11:36:38.000Z</published>
+    </entry>
+</feed>
