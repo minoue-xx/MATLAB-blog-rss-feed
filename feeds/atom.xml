@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://minoue-xx.github.io/MATLAB-blog-rss-feed/</id>
+    <title>MATLAB 関連ブログ RSS</title>
+    <updated>2026-12-12T15:17:12.650Z</updated>
+    <generator>minoue-xx/MATLAB-blog-rss-feed</generator>
+    <link rel="alternate" href="https://minoue-xx.github.io/MATLAB-blog-rss-feed/"/>
+    <link rel="self" href="https://minoue-xx.github.io/MATLAB-blog-rss-feed/feeds/atom.xml"/>
+    <subtitle>MATLAB に関するブログの更新をまとめたRSSフィード</subtitle>
+    <logo>https://minoue-xx.github.io/MATLAB-blog-rss-feed/images/icon.png</logo>
+    <icon>https://minoue-xx.github.io/MATLAB-blog-rss-feed/images/favicon.ico</icon>
+    <rights>minoue-xx/MATLAB-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[uifigureでマウスホバー判定 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/AkaVee/items/3a4ed48f1fd66d66b358</id>
+        <link href="https://qiita.com/AkaVee/items/3a4ed48f1fd66d66b358"/>
+        <updated>2026-12-09T22:07:43.000Z</updated>
+        <summary type="html"><![CDATA[はじめに MATLABのオブジェクトにはよく隠れた有用なプロパティやメソッドが埋まっています。 今回は、uifigureのコールバック用プロパティであるWindowButtonMotionFcn（マウスが動いた場合に実行）に渡される引数のイベントに、HitObject（現...]]></summary>
+        <content type="html"><![CDATA[はじめに MATLABのオブジェクトにはよく隠れた有用なプロパティやメソッドが埋まっています。 今回は、uifigureのコールバック用プロパティであるWindowButtonMotionFcn（マウスが動いた場合に実行）に渡される引数のイベントに、HitObject（現...]]></content>
+        <published>2026-12-09T22:07:43.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ply読み取りにpcreadの代わりにreadmatrixを使ってみる | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/scisel/items/cf2af8b092e1b1e3f80c</id>
+        <link href="https://qiita.com/scisel/items/cf2af8b092e1b1e3f80c"/>
+        <updated>2026-12-06T22:11:12.000Z</updated>
+        <summary type="html"><![CDATA[0. はじめに MATLABでplyなどの点群解析を行うとき、R2026aまではComputer Vision ToolboxとLiDAR Toolboxを使用する機会が多かったかと思いますが、R2026bからPoint Cloud Toolboxが登場したことにより、雰...]]></summary>
+        <content type="html"><![CDATA[0. はじめに MATLABでplyなどの点群解析を行うとき、R2026aまではComputer Vision ToolboxとLiDAR Toolboxを使用する機会が多かったかと思いますが、R2026bからPoint Cloud Toolboxが登場したことにより、雰...]]></content>
+        <published>2026-12-06T22:11:12.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[simulinkモデル作成着手から累計作業時間40時間で実機検証できた話 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/griffin921/items/fc48b9881bdb4ed25b12</id>
+        <link href="https://qiita.com/griffin921/items/fc48b9881bdb4ed25b12"/>
+        <updated>2026-12-04T22:05:15.000Z</updated>
+        <summary type="html"><![CDATA[いきなり：Simulink Agentic Toolkitオモシロイ 皆さんご存知だと思うが、LLM(Claude CodeとかCodexとかGitHub Copilotとか）を繋いでくれるMCP ServerやSimulink用Skillファイルなどがパッケージングされ...]]></summary>
+        <content type="html"><![CDATA[いきなり：Simulink Agentic Toolkitオモシロイ 皆さんご存知だと思うが、LLM(Claude CodeとかCodexとかGitHub Copilotとか）を繋いでくれるMCP ServerやSimulink用Skillファイルなどがパッケージングされ...]]></content>
+        <published>2026-12-04T22:05:15.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「読むのはローカル、書くのはクラウド」ブロック線図→Simulinkを VRAM 8GB で試したら、符号1つで答えが1から1/3に変わった | Zennの「MATLAB」のフィード]]></title>
+        <id>https://zenn.dev/hutian000/articles/4f2add5d6c271a</id>
+        <link href="https://zenn.dev/hutian000/articles/4f2add5d6c271a"/>
+        <updated>2026-12-04T09:57:31.000Z</updated>
+        <summary type="html"><![CDATA[こんにちは、ふくろう先輩です🦉 理工系の院生で、研究まわりの作業を Claude で少しずつ自動化しています。 この記事では、制御のブロック線図の画像から構造を読み取り、Simulink のモデルを作って動かすまでを、手元の PC で動くローカルLLM と、クラウドの Claude で分担して試した結果をまとめます。 先に結論を3つ書きます。 きれいな画像なら、「画像を読むのはローカルの 8B、...]]></summary>
+        <content type="html"><![CDATA[こんにちは、ふくろう先輩です🦉 理工系の院生で、研究まわりの作業を Claude で少しずつ自動化しています。 この記事では、制御のブロック線図の画像から構造を読み取り、Simulink のモデルを作って動かすまでを、手元の PC で動くローカルLLM と、クラウドの Claude で分担して試した結果をまとめます。 先に結論を3つ書きます。 きれいな画像なら、「画像を読むのはローカルの 8B、Simulink のコードを書くのは Claude」で全部合格しました（20/20）。 ローカルだけでは、Simulink のコードは一度も動きませんでした（0/36）。正しい構造を渡しても同じで...]]></content>
+        <author>
+            <name>ふくろう先輩</name>
+        </author>
+        <published>2026-12-04T09:57:31.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MATLABのコンテストをHackした話 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/tomtkg/items/a2a2f45abf7869c44740</id>
+        <link href="https://qiita.com/tomtkg/items/a2a2f45abf7869c44740"/>
+        <updated>2026-12-03T22:09:47.000Z</updated>
+        <summary type="html"><![CDATA[MATLABのコンテストをHackした話を紹介します． コンテストの詳細，一般的な取り組み例については，昨日の記事をご確認ください．  本記事では，私が発見した運営の意図しない抜け道・裏技とそれを利用（Hack）して作成したゲームを紹介します． 2024年のMATLAB...]]></summary>
+        <content type="html"><![CDATA[MATLABのコンテストをHackした話を紹介します． コンテストの詳細，一般的な取り組み例については，昨日の記事をご確認ください．  本記事では，私が発見した運営の意図しない抜け道・裏技とそれを利用（Hack）して作成したゲームを紹介します． 2024年のMATLAB...]]></content>
+        <published>2026-12-03T22:09:47.000Z</published>
+    </entry>
+</feed>
