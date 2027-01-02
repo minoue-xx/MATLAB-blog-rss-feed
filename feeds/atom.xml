@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://minoue-xx.github.io/MATLAB-blog-rss-feed/</id>
+    <title>MATLAB 関連ブログ RSS</title>
+    <updated>2027-01-02T15:59:57.954Z</updated>
+    <generator>minoue-xx/MATLAB-blog-rss-feed</generator>
+    <link rel="alternate" href="https://minoue-xx.github.io/MATLAB-blog-rss-feed/"/>
+    <link rel="self" href="https://minoue-xx.github.io/MATLAB-blog-rss-feed/feeds/atom.xml"/>
+    <subtitle>MATLAB に関するブログの更新をまとめたRSSフィード</subtitle>
+    <logo>https://minoue-xx.github.io/MATLAB-blog-rss-feed/images/icon.png</logo>
+    <icon>https://minoue-xx.github.io/MATLAB-blog-rss-feed/images/favicon.ico</icon>
+    <rights>minoue-xx/MATLAB-blog-rss-feed</rights>
+    <entry>
+        <title type="html"><![CDATA[同じプログラムなのに答えが違う? パソコンとマイコンで計算を比べてみた | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/HIx43/items/74dae32937a58f7b4963</id>
+        <link href="https://qiita.com/HIx43/items/74dae32937a58f7b4963"/>
+        <updated>2027-01-02T04:46:21.000Z</updated>
+        <summary type="html"><![CDATA[この記事でやったこと パソコンと、家電や車などに入っている小さなコンピュータ(マイコン)は、計算する部品(CPU)の種類が違います。  パソコンの CPU: x86-64 という種類 今回のマイコンの CPU: ARM Cortex-M4F という種類  「同じプログラム...]]></summary>
+        <content type="html"><![CDATA[この記事でやったこと パソコンと、家電や車などに入っている小さなコンピュータ(マイコン)は、計算する部品(CPU)の種類が違います。  パソコンの CPU: x86-64 という種類 今回のマイコンの CPU: ARM Cortex-M4F という種類  「同じプログラム...]]></content>
+        <published>2027-01-02T04:46:21.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[シミュレーションとプログラムで答えは同じ? MIL・パソコン・PIL の違いを調べてみた | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/HIx43/items/693641d1ac91de2976e8</id>
+        <link href="https://qiita.com/HIx43/items/693641d1ac91de2976e8"/>
+        <updated>2027-01-02T04:46:06.000Z</updated>
+        <summary type="html"><![CDATA[この記事でやったこと 車、ロボット、無人航空機(ドローン)、ロケットなどの制御を Simulink で作るとき、シミュレーション(MIL)で確かめた答えは、実際に動くプログラムでも同じになるのでしょうか。 この記事は、1 本目の記事(パソコンとマイコンで計算を比べた話)の...]]></summary>
+        <content type="html"><![CDATA[この記事でやったこと 車、ロボット、無人航空機(ドローン)、ロケットなどの制御を Simulink で作るとき、シミュレーション(MIL)で確かめた答えは、実際に動くプログラムでも同じになるのでしょうか。 この記事は、1 本目の記事(パソコンとマイコンで計算を比べた話)の...]]></content>
+        <published>2027-01-02T04:46:06.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[macOS Matlab R2026b ~ Update 3でアップデート失敗 | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/Soluna_Eureka/items/53d205e7f5bf8654a2f8</id>
+        <link href="https://qiita.com/Soluna_Eureka/items/53d205e7f5bf8654a2f8"/>
+        <updated>2026-12-31T05:46:41.000Z</updated>
+        <summary type="html"><![CDATA[Update 4以降は，正常にアップデート可能 当初の環境 >> ver -support ---------------------------------------------------- MATLAB バージョン: 26.2.0.3386108 (R2026b) ...]]></summary>
+        <content type="html"><![CDATA[Update 4以降は，正常にアップデート可能 当初の環境 >> ver -support ---------------------------------------------------- MATLAB バージョン: 26.2.0.3386108 (R2026b) ...]]></content>
+        <published>2026-12-31T05:46:41.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MATLAB R2026bでEEGLABのプラグイン追加ができない問題を解決する | MATLABタグが付けられた新着記事 - Qiita]]></title>
+        <id>https://qiita.com/dylab/items/193ba477ff598b63c903</id>
+        <link href="https://qiita.com/dylab/items/193ba477ff598b63c903"/>
+        <updated>2026-12-30T08:22:56.000Z</updated>
+        <summary type="html"><![CDATA[1. はじめに  MATLAB R2026bにEEGLAB（2026.0.0）を導入し、プラグイン追加のために[File] > [Manage EEGLAB extensions]でプラグイン管理画面に進もうとしたところ、次のエラーが発生しました。  コマンドウインドウ ...]]></summary>
+        <content type="html"><![CDATA[1. はじめに  MATLAB R2026bにEEGLAB（2026.0.0）を導入し、プラグイン追加のために[File] > [Manage EEGLAB extensions]でプラグイン管理画面に進もうとしたところ、次のエラーが発生しました。  コマンドウインドウ ...]]></content>
+        <published>2026-12-30T08:22:56.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【ハーネス開発ノート #1】AI × Simulink｜ハーネスエンジニアリングを車両シミュレーションで試してみた | Zennの「MATLAB」のフィード]]></title>
+        <id>https://zenn.dev/crystal_tec_jp/articles/e74bd27c8f4733</id>
+        <link href="https://zenn.dev/crystal_tec_jp/articles/e74bd27c8f4733"/>
+        <updated>2026-12-25T02:57:05.000Z</updated>
+        <summary type="html"><![CDATA[Crystal Tech Blog 💎｜ハーネス開発ノート #1 こんにちは、Crystal株式会社の桐生です。 普段は大学院生として研究をし、今はインターン生として取り組ませてもらっています。 普段はAIについての研究をしており、AIのことや製造業について学ばせていただいています。 初めてのブログです！ 不慣れですがこれから活動記録として残していくので優しい目で見ていただけると幸いです！ AI...]]></summary>
+        <content type="html"><![CDATA[Crystal Tech Blog 💎｜ハーネス開発ノート #1 こんにちは、Crystal株式会社の桐生です。 普段は大学院生として研究をし、今はインターン生として取り組ませてもらっています。 普段はAIについての研究をしており、AIのことや製造業について学ばせていただいています。 初めてのブログです！ 不慣れですがこれから活動記録として残していくので優しい目で見ていただけると幸いです！ AIエージェントが安全かつ正確に動作するための環境や枠組みを設計や構築する技術のこと。 生成AIへの指示や質問文を最適に設計する技術のプロンプトエンジニアリングから始まり、AIが正しく判断・行動できる...]]></content>
+        <author>
+            <name>Crystal株式会社</name>
+        </author>
+        <published>2026-12-25T02:57:05.000Z</published>
+    </entry>
+</feed>
